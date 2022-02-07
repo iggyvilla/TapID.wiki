@@ -30,7 +30,7 @@ All-in-all, when someone taps a card, this is everything the system does (no jar
 5. That plugin answers, does it's job, says if everything went well 
 6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
 
-Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. You don't have to though, _that's the magic of Computer Science_.
+Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. If you don't then research the words you don't understand one by one until you can get it. Or ask a question in the repo's issues section. You don't have to understand it low-level though, _that's the magic of Computer Science_.
 
 1. Ground Module detects an RFID card on its sensor
 2. `POST` requests a (correctly formatted) JSON payload via HTTP (preferably HTTPS, see future plans page) to the TapAPI REST API with the user's private-key encrypted JWT
