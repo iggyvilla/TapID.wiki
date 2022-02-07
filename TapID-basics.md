@@ -15,3 +15,8 @@ This is where all the processing happens. You can think of a server as something
 Maybe you've heard of Minecraft servers, and that's exactly what it does when you connect to one. Your game asks for the location of other players, and the server _serves_ the data to you.
 
 In TapID's case, we serve if a person actually is the person they say they are (and didn't just spoof a card), then the server asks your plug-in to do what it does. If your plug-in errors anywhere, then the server will relay that to the Ground Module.
+
+## Ground Module
+The Ground Module is how we physically interface with the server. It's where the user actually taps their card on to prove it's them. Again, all the verifying is done on the [server](https://github.com/iggyvilla/TapID/wiki/TapID-basics#plug-ins), the most basic Ground Module's job is to _just relay the information_ in the card to the server. This ground module can do anything. Seriously. As long as it talks with the server via Wi-Fi, then it's a Ground Module.
+
+For example, you can add a keypad (like I did) so the canteen staff can enter how much money you spent on cheese sticks or maybe add a screen to show how late you are to class. The possibilities are endless, as long as you can think of them.
