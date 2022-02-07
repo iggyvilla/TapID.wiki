@@ -8,6 +8,8 @@ Creating a Ground Module | C++/MicroPython, microcontrollers, some basic electro
 Improving on the API | Python and some basic public-private key cryptography, some PostgreSQL, Git control, basic Linux shell knowledge
 Forking the system/making it my own | All of the above!
 
+Looks like a lot? Don't be daunted by the amount. A few YouTube videos will get you on track!
+
 ## IDEs 
 These are the programs I recommend to use when working on certain things in the Tap ecosystem. These are my preferences, and I'm simply recommending them because I found them useful, fast, and reliable.
 1. PyCharm - IDE for Python development 
