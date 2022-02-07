@@ -9,3 +9,9 @@ The reason I like to call it a "Tap" ecosystem is because of its modularity. Sin
 Plug-ins are basically the different things you can do with TapID, and the reason that TapID is unique. When we verify a persons identity, the plug-in kicks in and does the processing it was coded to do.
 
 Confusing? For example, someone wants to buy food in the canteen. The person then puts down his/her card on the sensor, we verify that it's them, then the server goes: "What do we do when someone wants to buy chits?". That's when the plug-in runs (you can code it to do anything, which is the magic of the system)! In this case, we have to check how much money they have currently, and subtract the money they spent on chits from it. That subtracting and checking is what the plug-in does. It can do anything you wish, as long as it answers to the server's question of "What do we do when someone wants to ____?".
+
+## TapAPI
+This is where all the processing happens. You can think of a server as something that answers orders from other little computers. 
+Maybe you've heard of Minecraft servers, and that's exactly what it does when you connect to one. Your game asks for the location of other players, and the server _serves_ the data to you.
+
+In TapID's case, we serve if a person actually is the person they say they are (and didn't just spoof a card), then the server asks your plug-in to do what it does. If your plug-in errors anywhere, then the server will relay that to the Ground Module.
