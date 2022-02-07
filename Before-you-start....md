@@ -23,3 +23,6 @@ Below are some YouTube channels I 100% recommend for learning:
 3. [Tech With Tim](https://www.youtube.com/c/TechWithTim) - Python/C++
 4. [Electronoobs](https://www.youtube.com/c/ELECTRONOOBS) - Electronics/microcontrollers
 5. [AddOhms](https://www.youtube.com/c/AddOhms) - Electronics/microcontrollers 
+
+## What if my question is really Tap-centric and Google can't answer it?
+Don't be afraid to open an issue in GitHub and label it as a question! I'll make sure to answer your question.
