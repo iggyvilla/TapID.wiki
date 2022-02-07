@@ -5,7 +5,7 @@ Feature | You have to know...
 --------|---------
 Adding a plug-in | Python, Git control
 Creating a Ground Module | C++/MicroPython, microcontrollers, some basic electronics 
-Improving on the API | Python and some basic public-private key cryptography, some PostgreSQL, Git control
+Improving on the API | Python and some basic public-private key cryptography, some PostgreSQL, Git control, basic Linux shell knowledge
 Forking the system/making it my own | All of the above!
 
 ## IDEs 
