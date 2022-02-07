@@ -1,4 +1,11 @@
 ## What is TapID and its ecosystem?
-I find that the best way to think of it is if you think of TapID as a way of "signing" things to make sure it's actually you. The way we "sign" things is with public-private key cryptography (A.K.A. asymmetric cryptography). This all came from the idea of paying with RFID cards in the canteen. I first had to address the question: "How do we make sure it's actually the person buying?".
+I find that the best way to think of it is if you think of TapID as a way of "signing" things to make sure it's actually you. The way we "sign" things is with public-private key cryptography (A.K.A. [asymmetric cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)). This all came from the idea of paying with RFID cards in the canteen instead of those pesky chits. I first had to address the question: "How do we make sure it's actually the person buying?". Once I had that down, the system's potential started to show.
 
 If we can verify that it's actually the person putting their card down on a sensor, then we can do a lot with that "verified" status. We can use that to perhaps automate borrowing library books, opening doors, tracking in/out times, etc. There's a lot you can do with it, and I'm sure you can think of something cool and useful to use on.
+
+The reason I like to call it a "Tap" ecosystem is because of its modularity. Since its open-sourced and you can see the code for yourself, you can easily add your own plug-ins and functionality in the server or make your own Ground Modules that talk with the server itself. 
+
+## Plug-ins
+Plug-ins are basically the different things you can do with TapID, and the reason that TapID is unique. When we verify a persons identity, the plug-in kicks in and does the processing it was coded to do.
+
+Confusing? For example, someone wants to buy food in the canteen. The person then puts down his/her card on the sensor, we verify that it's them, then the server goes: "What do we do when someone wants to buy chits?". That's when the plug-in runs (you can code it to do anything, which is the magic of the system)! In this case, we have to check how much money they have currently, and subtract the money they spent on chits from it. That subtracting and checking is what the plug-in does. It can do anything you wish, as long as it answers to the server's question of "What do we do when someone wants to ____?".
