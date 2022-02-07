@@ -22,10 +22,19 @@ The Ground Module is how we physically interface with the server. It's where the
 For example, you can add a keypad (like I did) so the canteen staff can enter how much money you spent on cheese sticks or maybe add a screen to show how late you are to class. The possibilities are endless, as long as you can think of them.
 
 ## Communication hierarchy 
-All-in-all, when someone taps a card, this is everything the system does:
+All-in-all, when someone taps a card, this is everything the system does (no jargon):
 1. Ground Module detects a card
-2. Sends a "locked box" (a JWT) in the card to the server
+2. Sends a "locked box" in the card to the server
 3. Server checks if they can "open" the "locked box" with the right key
 4. If they can, they ask "Hey, what do we do if someone wants ____ to happen?"
 5. That plugin answers, does it's job, says if everything went well 
+6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
+
+Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID in its very core. You don't have to though, _that's the magic of Computer Science_.
+
+1. Ground Module detects an RFID card on its sensor
+2. POST requests a (correctly formatted) JSON payload to TapAPI with the user's private-key encrypted JWT
+3. Server tries to decrypt the JWT with the public key associated with the RFID card's 8-bit UID
+4. Use Python's `importlib` to dynamically import the plug-in's `run()` function and run it
+5. If it throws an exception, return an internal server error response. If it doesn't, return a `200 OK` response 
 6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
