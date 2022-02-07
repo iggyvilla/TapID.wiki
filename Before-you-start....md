@@ -20,9 +20,10 @@ The internet is an amazing place to learn. Trust me. All the knowledge I needed 
 Below are some YouTube channels I 100% recommend for learning:
 1. [freeCodeCamp](https://www.youtube.com/c/Freecodecamp) - for anything Computer Science in general
 2. [Corey Schafer](https://www.youtube.com/c/Coreyms) - Flask and anything Python
-3. [Tech With Tim](https://www.youtube.com/c/TechWithTim) - Python/C++
+3. [Tech With Tim](https://www.youtube.com/c/TechWithTim) - Python servers (I like Corey Schafer more, personally, but he's an option too)
 4. [Electronoobs](https://www.youtube.com/c/ELECTRONOOBS) - Electronics/microcontrollers
 5. [AddOhms](https://www.youtube.com/c/AddOhms) - Electronics/microcontrollers 
+6. [thenewboston](https://www.youtube.com/user/thenewboston) - C++
 
 ## What if my question is really Tap-centric and Google can't answer it?
 Don't be afraid to open an issue in GitHub and label it as a question! I'll make sure to answer your question.
