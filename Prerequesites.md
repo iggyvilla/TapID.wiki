@@ -15,3 +15,11 @@ These are the programs I recommend to use when working on certain things in the 
 3. Arduino IDE 2.0 - For anything Arduino
 
 ## Where can I learn all these things?
+The internet is an amazing place to learn. Trust me. All the knowledge I needed to build this system from the ground up came from the internet. Your number one friend is Google and don't be afraid to Google any questions! Check any forums (StackOverflow, Arduino, Reddit) and see if any of their answers work.
+
+Below are some YouTube channels I 100% recommend for learning:
+1. [freeCodeCamp](https://www.youtube.com/c/Freecodecamp) - for anything Computer Science in general
+2. [Corey Schafer](https://www.youtube.com/c/Coreyms) - Flask and anything Python
+3. [Tech With Tim](https://www.youtube.com/c/TechWithTim) - Python/C++
+4. [Electronoobs](https://www.youtube.com/c/ELECTRONOOBS) - Electronics/microcontrollers
+5. [AddOhms](https://www.youtube.com/c/AddOhms) - Electronics/microcontrollers 
