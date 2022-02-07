@@ -1,0 +1,4 @@
+## What is TapID and its ecosystem?
+I find that the best way to think of it is if you think of TapID as a way of "signing" things to make sure it's actually you. The way we "sign" things is with public-private key cryptography (A.K.A. asymmetric cryptography). This all came from the idea of paying with RFID cards in the canteen. I first had to address the question: "How do we make sure it's actually the person buying?".
+
+If we can verify that it's actually the person putting their card down on a sensor, then we can do a lot with that "verified" status. We can use that to perhaps automate borrowing library books, opening doors, tracking in/out times, etc. There's a lot you can do with it, and I'm sure you can think of something cool and useful to use on.
