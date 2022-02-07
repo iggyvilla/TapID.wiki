@@ -3,7 +3,7 @@ I find that the best way to think of it is if you think of TapID as a way of "si
 
 If we can verify that it's actually the person putting their card down on a sensor, then we can do a lot with that "verified" status. We can use that to perhaps automate borrowing library books, opening doors, tracking in/out times, etc. There's a lot you can do with it, and I'm sure you can think of something cool and useful to use on.
 
-The reason I like to call it a "Tap" ecosystem is because of its modularity. Since its open-sourced and you can see the code for yourself, you can easily add your own plug-ins and functionality in the server or make your own Ground Modules that talk with the server itself. 
+The reason I like to call it a "Tap" ecosystem is because of its modularity. Since its open-sourced and you can see the code for yourself, you can easily add your own [plug-ins](https://github.com/iggyvilla/TapID/wiki/TapID-basics#plug-ins) and functionality in the server or make your own Ground Modules that talk with the server itself. 
 
 ## Plug-ins
 Plug-ins are basically the different things you can do with TapID, and the reason that TapID is unique. When we verify a persons identity, the plug-in kicks in and does the processing it was coded to do.
