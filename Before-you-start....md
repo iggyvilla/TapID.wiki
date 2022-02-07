@@ -3,8 +3,8 @@ Depends on what exactly you want to add on the system! Check out the table below
 
 Feature | You have to know...
 --------|---------
-Adding a plug-in | Python, Git control
-Creating a Ground Module | C++/MicroPython, microcontrollers, some basic electronics 
+Adding a [plug-in](https://github.com/iggyvilla/TapID/wiki/TapID-basics#plug-ins) | Python, Git control
+Creating a [Ground Module](https://github.com/iggyvilla/TapID/wiki/TapID-basics#ground-module) | C++/MicroPython, microcontrollers, some basic electronics 
 Improving on the [API](https://github.com/iggyvilla/TapID/wiki/TapID-basics#tapapi) | Python and some basic public-private key cryptography, some PostgreSQL, Git control, basic Linux shell knowledge
 Forking the system/making it my own | All of the above!
 
