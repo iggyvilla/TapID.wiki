@@ -20,3 +20,12 @@ In TapID's case, we serve if a person actually is the person they say they are (
 The Ground Module is how we physically interface with the server. It's where the user actually taps their card on to prove it's them. Again, all the verifying is done on the [server](https://github.com/iggyvilla/TapID/wiki/TapID-basics#plug-ins), the most basic Ground Module's job is to _just relay the information_ in the card to the server. This ground module can do anything. Seriously. As long as it talks with the server via Wi-Fi, then it's a Ground Module.
 
 For example, you can add a keypad (like I did) so the canteen staff can enter how much money you spent on cheese sticks or maybe add a screen to show how late you are to class. The possibilities are endless, as long as you can think of them.
+
+## Communication hierarchy 
+All-in-all, when someone taps a card, this is everything the system does:
+1. Ground Module detects a card
+2. Sends a "locked box" (a JWT) in the card to the server
+3. Server checks if they can "open" the "locked box" with the right key
+4. If they can, they ask "Hey, what do we do if someone wants ____ to happen?"
+5. That plugin answers, does it's job, says if everything went well 
+6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
