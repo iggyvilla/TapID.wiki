@@ -73,6 +73,8 @@ Enter your database password:
 <enter password>
 Enter your plug-ins event_name:
 <enter event name>
+Enter the password required to verify your JWT:
+<enter password for JWT verification>
 Creating public-private key pair...
 Inserting public key into database and private key in test database...
 
