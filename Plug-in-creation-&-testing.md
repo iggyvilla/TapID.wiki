@@ -65,3 +65,16 @@ If you need to test if it just runs without the real server, then you can just d
 2. Run the server by first `cd`-ing to its directory in the terminal and running `pip install pipenv`, `pipenv shell`, then `pipenv install` 
 2. Run `/extras/home_testing.py`. Answer the questions there it should give you a JSON payload in the terminal. Copy it and store it somewhere.
 3. Post a `PUT` request to `http://localhost:5000/event` with the payload given by `home_testing.py` (you can use Python's [requests module](https://realpython.com/python-requests/)).
+
+```
+Enter your database username:
+<enter username>
+Enter your database password:
+<enter password>
+Enter your plug-ins event_name:
+event
+Creating public-private key pair...
+Inserting public key into database and private key in test database...
+Payload to send to the server:
+{'event_name': 'event', 'jwt': 'eyJ0eXA ... kIQ', 'event_data': {'test': 'test'}}
+```
