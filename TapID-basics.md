@@ -26,8 +26,8 @@ All-in-all, when someone taps a card, this is everything the system does, un-jar
 _(For the sake of this example, let's pretend someone orders chits)_
 1. Ground Module detects a card with a persons information in a "locked box"
 2. Sends that "locked box" to the server 
-3. Server checks if they can "open" the "locked box" with the key assigned to the person
-4. If they can, they ask "Hey, what do we do if someone wants <event user is requesting> to happen?" (if it can't then someone is up to no good)
+3. Server checks if they can "open" the "locked box" with the key assigned to the person (if it doesn't open then someone is up to no good)
+4. If they can, they ask "Hey, this guy wants to order chits, what do we do?" 
 5. That plugin answers, does it's job, and tells the server if everything went well 
 6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
 
