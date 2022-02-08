@@ -1,2 +1,91 @@
 ## How do I make a plug-in?
-I assume you already know some Python before reading this page. If you don't, there are a lot of good tutorials on YouTube, and I linked a few channels I like in the ["Before you start..."](https://github.com/iggyvilla/TapID/wiki/Before-you-start...#where-can-i-learn-all-these-things) section.
+I will preface this by saying that I assume you already know some Python and API networking before reading this page. If you don't, there are a lot of good tutorials on YouTube, and I linked a few channels I like in the ["Before you start..."](https://github.com/iggyvilla/TapID/wiki/Before-you-start...#where-can-i-learn-all-these-things) section.
+
+There is an example plug-in in the main branch of the repo in `tapapi/plugins/example`. Let's check it out here and go through it line by line:
+```python
+from utils.responses import PluginResponse
+
+event_name = "example_event"
+
+
+def run(jwt_decoded: dict, event_data: dict, args) -> PluginResponse:
+    return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
+```
+The plug-in basically echoes back the `event_data` sent to it and the decoded JWT. **ONLY USE THIS FOR TESTING.**
+
+***
+
+## Basic setup
+
+First, we import a PluginResponse. It's a simple class that encapsulates information that TapAPI will need to return to the Ground Module.
+### Importing
+```python
+from utils.responses import PluginResponse
+```
+**EVERY plug-in has to return a `PluginResponse`** for the sake of safety and reliability. We don't want any plug-in to return anything other than a simple HTTP response code and a JSON payload to the Ground Module. If you return anything other than a `PluginResponse`, the server will refuse to return any information aside from a `501` error response code.
+
+### Event name
+We then define a variable named event_name and assign it a string
+```python
+event_name = "example_event"
+```
+This is where you define the name that your plug-in will respond to. When a Ground Module requests an event, it should request for your plug-in using its event name. 
+
+_ex._ 
+When a Ground Module requests with this payload:
+```json
+{
+  "jwt": "...",
+  "uid": "4B 3D 29 1C",
+  "event_name": "canteen_purchase",
+  "event_data": {
+    "subtract_amount": 50
+  }
+}
+```
+
+A plug-in where its `event_name = "canteen_purchase"` will be ran.
+
+### run() function
+The star of the show, the run function, has to be defined and has to be a function named `run`.
+```py
+def run(jwt_decoded: dict, event_data: dict, args) -> PluginResponse: 
+```
+The `: dict` or `-> PluginResponse` parts are not needed (they are called type hints, see [this Real Python article](https://realpython.com/lessons/type-hinting/)), but are recommended because type hints give an IDE's IntelliSense feature an idea of what  data type you're working with, meaning you'll have an easier time coding because you get pop-ups of a types properties/methods.
+
+Then anything you want can happen within the function, as long as it returns the PluginResponse class. This class has to give a [HTTP response code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) representative of what your plug-in just did.
+```py
+    return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
+```
+And that's it! Congratulations on your first plug-in. Just put the plug-in inside the `/plugins` directory of wherever the server is being run on and restart the server (which means you preferably add a plug-in when the system is not being used at all). 
+
+## Testing on a local machine
+If you need to test if it just runs without the real server, then you can just download the repo, and run the server on your own machine, although you'll have to do a few things first. 
+1. Install PostgreSQL and make a database with the correct tables (check the commands below). 
+2. Run `home_testing.py` in the repos `/extras` directory and answer the questions there. It should give you a JSON payload in the terminal. Copy it and store it somewhere.
+3. Post a `PUT` request to `http://localhost:5000/event` with the payload given by `home_testing.py` (you can use Python's [requests module](https://realpython.com/python-requests/)).
+
+### PostgreSQL commands
+
+Open the PostgreSQL terminal (it should install when you install Postgres) and enter these commands in order:
+```sql
+create database tapid;
+
+create table public_keys (
+    uid varchar(11) primary key,
+    public_key text unique
+);
+
+create table test_key_pairs (
+    uid varchar(11) primary key,
+    private_key text,
+    public_key text
+);
+
+create table metrics (
+    metric_id serial primary key,
+    event_name text,
+    metric_data json
+);
+```
+TapAPI requires a database to store data in before starting so no data gets destroyed. It's just strict like that.
