@@ -83,4 +83,4 @@ Payload to send to the server:
 ```
 _What home_testing.py looks like_
 
-`home_testing.py` basically adds a dummy entry in the TapID database for the card UID `00 00 00 00` and makes a JWT that decodes for that UID.
+`home_testing.py` basically adds a dummy entry in the TapID database for the card UID `00 00 00 00` and makes a JWT that decodes for that UID. **It will error if you run it again and have run the program before. It's not a bug, it's a feature!**
