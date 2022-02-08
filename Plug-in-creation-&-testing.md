@@ -72,9 +72,10 @@ Enter your database username:
 Enter your database password:
 <enter password>
 Enter your plug-ins event_name:
-event
+<enter event name>
 Creating public-private key pair...
 Inserting public key into database and private key in test database...
 Payload to send to the server:
 {'event_name': 'event', 'jwt': 'eyJ0eXA ... kIQ', 'event_data': {'test': 'test'}}
 ```
+_What home_testing.py looks like_
