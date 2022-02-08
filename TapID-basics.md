@@ -22,12 +22,13 @@ The Ground Module is how we physically interface with the server. It's where the
 For example, you can add a keypad (like I did) so the canteen staff can enter how much money you spent on cheese sticks or maybe add a screen to show how late you are to class. The possibilities are endless, as long as you can think of them.
 
 ## Communication hierarchy 
-All-in-all, when someone taps a card, this is everything the system does (no jargon):
-1. Ground Module detects a card
-2. Sends a "locked box" in the card to the server
-3. Server checks if they can "open" the "locked box" with the right key
-4. If they can, they ask "Hey, what do we do if someone wants ____ to happen?"
-5. That plugin answers, does it's job, says if everything went well 
+All-in-all, when someone taps a card, this is everything the system does, un-jargonized for the newbies:
+_(For the sake of this example, let's pretend someone orders chits)_
+1. Ground Module detects a card with a persons information in a "locked box"
+2. Sends that "locked box" to the server 
+3. Server checks if they can "open" the "locked box" with the key assigned to the person
+4. If they can, they ask "Hey, what do we do if someone wants <event user is requesting> to happen?" (if it can't then someone is up to no good)
+5. That plugin answers, does it's job, and tells the server if everything went well 
 6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
 
 
