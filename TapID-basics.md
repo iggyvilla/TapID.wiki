@@ -2,7 +2,7 @@
 I find that the best way to think of it is if you think of TapID as a way of "signing" things to make sure it's actually you. The way we "sign" things is with public-private key cryptography (A.K.A. [asymmetric cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)). This all came from the idea of paying with RFID cards in the canteen instead of those pesky chits. I first had to address the question: "How do we make sure it's actually the person buying?". Once I had that down, the system's potential started to show.
 
 ![The very first TapID prototype](https://cdn.discordapp.com/attachments/878539043372171284/940532362666725426/D9D1DFC2-8952-47D0-9F2D-064E63EA92CE.jpg)
-_The very first TapID prototype_
+_The very first TapID prototype (sorry about the messy lab)_
 
 ![The insides of the very first TapID prototype](https://media.discordapp.net/attachments/878539043372171284/940532437916725318/C5D48764-26E3-4A52-961A-997B7656471A.jpg?width=1280&height=720)
 _Inside the very first TapID prototype. It was powered through the Arduino Mega (I eventually learned that we didn't need this much power OR ports)_
