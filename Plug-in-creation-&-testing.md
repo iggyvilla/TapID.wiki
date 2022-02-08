@@ -82,3 +82,5 @@ Payload to send to the server:
 {'event_name': 'event', 'jwt': 'eyJ0eXA ... kIQ', 'event_data': {'test': 'test'}}
 ```
 _What home_testing.py looks like_
+
+`home_testing.py` basically adds a dummy entry in the TapID database for the card UID `00 00 00 00` and makes a JWT that decodes for that UID.
