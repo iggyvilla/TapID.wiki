@@ -41,5 +41,5 @@ Okay, I'll convert that to the nerd-word version. If you understand it, then con
 3. Server tries to decrypt the JWT with the public key associated with the RFID card's 8-bit UID
 4. If there's a decryption error it's either (1) a corrupted card or (2) a student up to no good
 4. Use Python's `importlib` to dynamically import the plug-in's `run()` function and run it
-5. If it throws an exception, return an internal server error response (around the `500` range). If it doesn't, return a `200 OK` response 
+5. If it throws an exception, return an internal server error response (`500 INTERNAL SERVER ERROR`). If it doesn't, return a `200 OK` response 
 6. If everything went well, the Ground Module **should** say everything went a-okay to the user through any means
