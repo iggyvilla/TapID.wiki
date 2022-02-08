@@ -5,7 +5,7 @@ I find that the best way to think of it is if you think of TapID as a way of "si
 _The very first TapID prototype (sorry about the messy lab)_
 
 ![The insides of the very first TapID prototype](https://media.discordapp.net/attachments/878539043372171284/940532437916725318/C5D48764-26E3-4A52-961A-997B7656471A.jpg?width=1280&height=720)
-_Inside the very first TapID prototype. It was powered through the Arduino Mega (I eventually learned that we didn't need this much power OR ports)_
+_Inside the very first TapID prototype. It was powered by the Arduino Mega (I eventually learned that we didn't need this much power OR ports)_
 
 If we can verify that it's actually the person putting their card down on a sensor, then we can do a lot with that "verified" status. We can use that to perhaps automate borrowing library books, opening doors, tracking in/out times, etc. There's a lot you can do with it, and I'm sure you can think of something cool and useful to use on.
 
