@@ -36,7 +36,7 @@ All-in-all, when someone taps a card, this is everything the system does (no jar
 
 Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. If you don't then research the words you don't understand one by one until you can get it. Or ask a question in the repo's issues section. Or just don't understand it. You don't have to understand it low-level, _that's the magic of Computer Science_...
 
-1. Ground Module detects an RFID card on its sensor
+1. Ground Module detects an RFID card on its sensor with a JWT stored in it's 0th-63rd sectors (minus trailer blocks)
 2. `POST` requests a (correctly formatted) JSON payload via HTTP (preferably HTTPS, see future plans page) to the TapAPI REST API with the user's private-key encrypted JWT
 3. Server tries to decrypt the JWT with the public key associated with the RFID card's 8-bit UID
 4. If there's a decryption error it's either (1) a corrupted card or (2) a student up to no good
