@@ -65,28 +65,3 @@ If you need to test if it just runs without the real server, then you can just d
 2. Run the server by first `cd`-ing to its directory in the terminal and running `pip install pipenv`, `pipenv shell`, then `pipenv install` 
 2. Run `/extras/home_testing.py`. Answer the questions there it should give you a JSON payload in the terminal. Copy it and store it somewhere.
 3. Post a `PUT` request to `http://localhost:5000/event` with the payload given by `home_testing.py` (you can use Python's [requests module](https://realpython.com/python-requests/)).
-
-### PostgreSQL commands
-
-Open the PostgreSQL terminal (it should install when you install Postgres) and enter these commands in order:
-```sql
-create database tapid;
-
-create table public_keys (
-    uid varchar(11) primary key,
-    public_key text unique
-);
-
-create table test_key_pairs (
-    uid varchar(11) primary key,
-    private_key text,
-    public_key text
-);
-
-create table metrics (
-    metric_id serial primary key,
-    event_name text,
-    metric_data json
-);
-```
-TapAPI requires a database to store data in before starting so no data gets destroyed. It's just strict like that.
