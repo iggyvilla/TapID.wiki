@@ -37,9 +37,10 @@ _(For the sake of this example, let's pretend someone orders chits)_
 5. That plugin answers, does it's job, and tells the server if everything went well 
 6. If everything went well, the Ground Module will say everything went a-okay to the user, else tell them something went wrong.
 
+![Diagram of the entire system](https://cdn.discordapp.com/attachments/878539043372171284/940546031916023848/unknown.png)
+_A diagram of the entire system_
 
 ***
-
 
 Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. If you don't then research the words you don't understand one by one until you can get it. Or ask a question in the repo's issues section. Or just don't understand it. You don't have to understand it low-level, _that's the magic of Computer Science_...
 
