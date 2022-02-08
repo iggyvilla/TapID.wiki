@@ -75,6 +75,7 @@ Enter your plug-ins event_name:
 <enter event name>
 Creating public-private key pair...
 Inserting public key into database and private key in test database...
+
 Payload to send to the server:
 {'event_name': 'event', 'jwt': 'eyJ0eXA ... kIQ', 'event_data': {'test': 'test'}}
 ```
