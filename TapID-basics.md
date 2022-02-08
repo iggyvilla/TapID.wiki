@@ -42,7 +42,7 @@ _A diagram of the entire system_
 
 ***
 
-Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. If you don't then research the words you don't understand one by one until you can get it. Or ask a question in the repo's issues section. Or just don't understand it. You don't have to understand it low-level, _that's the magic of Computer Science_...
+Okay, I'll convert that to the nerd-word version. If you understand it, then congratulations! You understand TapID at its very core. If you don't then research the words you don't understand one by one until you can get it. Or ask a question in the repo's issues section. Or just don't understand it. You don't have to understand it low-level (_that's the magic of Computer Science..._).
 
 1. Ground Module detects an RFID card on its sensor with a JWT stored in it's 0th-63rd sectors (minus trailer blocks)
 2. `POST` requests a (correctly formatted) JSON payload via HTTP (preferably HTTPS, see future plans page) to the TapAPI REST API with the user's private-key encrypted JWT
