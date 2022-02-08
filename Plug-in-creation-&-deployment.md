@@ -61,8 +61,9 @@ And that's it! Congratulations on your first plug-in. Just put the plug-in insid
 
 ## Testing on a local machine
 If you need to test if it just runs without the real server, then you can just download the repo, and run the server on your own machine, although you'll have to do a few things first. 
-1. Install PostgreSQL and make a database with the correct tables (check the commands below). 
-2. Run `home_testing.py` in the repos `/extras` directory and answer the questions there. It should give you a JSON payload in the terminal. Copy it and store it somewhere.
+1. Install PostgreSQL and make a database with the correct tables (check the commands below).
+2. Run the server by first `cd`-ing to its directory in the terminal and running `pip install pipenv`, `pipenv shell`, then `pipenv install` 
+2. Run `home_testing.py` in the repos `/extras` directory. Answer the questions there it should give you a JSON payload in the terminal. Copy it and store it somewhere.
 3. Post a `PUT` request to `http://localhost:5000/event` with the payload given by `home_testing.py` (you can use Python's [requests module](https://realpython.com/python-requests/)).
 
 ### PostgreSQL commands
