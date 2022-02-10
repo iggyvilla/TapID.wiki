@@ -53,7 +53,7 @@ The `: dict` or `-> PluginResponse` parts are not needed (they are called type h
 
 Then anything you want can happen within the function, as long as it returns an instance of the PluginResponse class. This class has to contain an [HTTP response code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) representative of what your plug-in just did and can optionally contain data to return to the Ground Module (which the Ground Module can receive do anything with). In this example plug-in case, we simply "echo" back the data sent to it and the decoded JWT. 
 
-**WARNING: DO NOT RETURN THE ENTIRE JWT WITH THE `PASS` KEY STILL PRESENT**
+**WARNING: DO NOT RETURN THE ENTIRE JWT WITH THE `PASS` KEY STILL PRESENT. MAKE SURE TO DO `jwt_decoded.pop("pass")` IN PRODUCTION**
 
 ```py
     return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
