@@ -10,7 +10,7 @@ Forking the system/making it my own | All of the above!
 
 Looks like a lot? Don't be daunted by the amount. A few YouTube videos and some passion will get you on track!
 
-## IDEs 
+## Integrated Development Environments (IDEs) 
 These are the programs I recommend to use when working on certain things in the Tap ecosystem. These are my preferences, and I'm simply recommending them because I found them useful, fast, and reliable.
 1. PyCharm - IDE for Python development 
 2. DataGrip - IDE for Database querying
