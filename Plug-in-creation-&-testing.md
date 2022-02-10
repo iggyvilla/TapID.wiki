@@ -13,8 +13,6 @@ def run(jwt_decoded: dict, event_data: dict, args) -> PluginResponse:
 ```
 The plug-in basically echoes back the `event_data` sent to it and the decoded JWT. **ONLY USE THIS FOR TESTING.**
 
-***
-
 ## Basic setup
 
 First, we import a PluginResponse. It's a simple class that encapsulates information that TapAPI will need to return to the Ground Module.
@@ -53,7 +51,10 @@ def run(jwt_decoded: dict, event_data: dict, args) -> PluginResponse:
 ```
 The `: dict` or `-> PluginResponse` parts are not needed (they are called type hints, see [this Real Python article](https://realpython.com/lessons/type-hinting/)), but are recommended because type hints give an IDE's IntelliSense feature an idea of what  data type you're working with, meaning you'll have an easier time coding because you get pop-ups of a types properties/methods. The `jwt_decoded` and `event_data` come from the Ground Module request itself, and you can use this data for your plug-ins needs.
 
-Then anything you want can happen within the function, as long as it returns an instance of the PluginResponse class. This class has to contain an [HTTP response code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) representative of what your plug-in just did and can contain data to return to the Ground Module (which the Ground Module can do anything with).
+Then anything you want can happen within the function, as long as it returns an instance of the PluginResponse class. This class has to contain an [HTTP response code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) representative of what your plug-in just did and can optionally contain data to return to the Ground Module (which the Ground Module can receive do anything with). In this example plug-in case, we simply "echo" back the data sent to it and the decoded JWT. 
+
+**WARNING: DO NOT RETURN THE ENTIRE JWT WITH THE `PASS` KEY STILL PRESENT**
+
 ```py
     return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
 ```
