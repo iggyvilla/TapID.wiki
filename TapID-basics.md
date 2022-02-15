@@ -48,6 +48,7 @@ Okay, I'll convert that to the nerd-word version. If you understand it, then con
 2. `POST` requests a (correctly formatted) JSON payload via HTTP (preferably HTTPS, see future plans page) to the TapAPI REST API with the user's private-key encrypted JWT
 3. Server tries to decrypt the JWT with the public key associated with the RFID card's 8-bit UID
 4. If there's a decryption error it's either (1) a corrupted card or (2) a student up to no good
+5. Check the JWT's `"pass"` key and if it matches your required password. If it's not, a student is up to no good (again)
 4. Use Python's `importlib` to dynamically import the plug-in's `run()` function and run it
 5. If it throws an exception, return an internal server error response (`500 INTERNAL SERVER ERROR`). If it doesn't, return a `200 OK` response 
 6. If everything went well, the Ground Module **should** say everything went a-okay to the user through any means
