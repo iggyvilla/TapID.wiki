@@ -1,5 +1,5 @@
 ## Making a plug-in
-I will preface this by saying that I assume you already know some Python and API networking before reading this page. If you don't, there are a lot of good tutorials on YouTube, and I linked a few channels I like in the ["Before you start..."](https://github.com/iggyvilla/TapID/wiki/Before-you-start...#where-can-i-learn-all-these-things) section.
+*I will preface this by saying that I assume you already know some Python and API networking before reading this page. If you don't, there are a lot of good tutorials on YouTube, and I linked a few channels I like in the ["Before you start..."](https://github.com/iggyvilla/TapID/wiki/Before-you-start...#where-can-i-learn-all-these-things) section.*
 
 There is an example plug-in in the main branch of the repo in `tapapi/plugins/example`. Let's check it out here and go through it line by line:
 ```python
