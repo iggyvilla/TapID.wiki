@@ -16,7 +16,7 @@ These are the programs I recommend to use when working on certain things in the 
 2. DataGrip - IDE for Database querying
 3. Arduino IDE 2.0 - For anything Arduino
 
-**Pro tip:** DataGrip is paid, but if you request a certificate of enrollment you can [get an education license](https://www.jetbrains.com/community/education/#students), valid for 1 year. More than enough for a small plug-in.
+**Pro tip:** DataGrip is paid, but if you request a certificate of enrollment from your school, you can [get an education license](https://www.jetbrains.com/community/education/#students) from JetBrains (DataGrip's and PyCharm's creators), valid for 1 year. More than enough for a small plug-in.
 
 ## Where can I learn all these things?
 The internet is an amazing place to learn. Trust me. All the knowledge I needed to build this system from the ground up came from the internet. Your number one friend is Google and don't be afraid to Google any questions! Check any forums (StackOverflow, Arduino, Reddit) and see if any of their answers work.
