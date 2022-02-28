@@ -1,3 +1,6 @@
+Once you enter the MicroPython REPL and have pressed `Ctrl+D` to restart the program, the logs should be similar to the ones attached here.
+###### Entries in angle brackets (`<` and `>`) are variable and will be different depending on your setup.
+
 ### Usual initialization logs:
 
 ```
@@ -15,9 +18,9 @@ AT+CWMODE=1
 
 OK
 
-CMD: AT+CWJAP="Akatsuki Hideout","8prongedseal"
+CMD: AT+CWJAP="<WiFi SSID>","<WiFi password>"
 resp:
-AT+CWJAP="Akatsuki Hideout","8prongedseal"
+AT+CWJAP="<WiFi SSID>","<WiFi password>"
 WIFI DISCONNECT
 WIFI CONNECTED
 WIFI GOT IP
@@ -27,8 +30,8 @@ OK
 CMD: AT+CIFSR
 resp:
 AT+CIFSR
-+CIFSR:STAIP,"192.168.100.188"
-+CIFSR:STAMAC,"c8:2b:96:08:fb:c1"
++CIFSR:STAIP,"<Ground Module IP>"
++CIFSR:STAMAC,"<Ground Module MAC Address>"
 
 OK
 
@@ -38,9 +41,9 @@ AT+CIPMUX=0
 
 OK
 
-CMD: AT+CIPSTART="TCP","192.168.100.7",8000
+CMD: AT+CIPSTART="TCP","<TapAPI IP>",<TapAPI port>
 resp:
-AT+CIPSTART="TCP","192.168.100.7",8000
+AT+CIPSTART="TCP","<TapAPI IP>",<TapAPI port>
 CONNECT
 
 OK
@@ -66,7 +69,7 @@ CLOSED
 SYSTEM INITIALIZATION COMPLETE
 ```
 
-### When an RFID card is detected with a valid JWT:
+### When an RFID card is detected with a valid JWT (this was with a test card):
 ```
 Card detected (uid=[0x4B, 0x69, 0x2D, 0x0C])
 Read a JWT from RFID.
