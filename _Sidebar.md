@@ -5,7 +5,7 @@
 
 ## Ground Modules
 * [Ground Modules](https://github.com/iggyvilla/TapID/wiki/Ground-Modules) 
-* [Ground Module logs](https://github.com/iggyvilla/TapID/wiki/Ground-Modules)
+* [Ground Module logs](https://github.com/iggyvilla/TapID/wiki/Ground-module-logs)
 
 ## Plug-ins
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
