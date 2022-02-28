@@ -1,1 +1,1 @@
-Ground moudles
+The Ground Module is based on the Raspberry Pi Pico and MicroPython 3.9.
