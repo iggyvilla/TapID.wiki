@@ -4,7 +4,7 @@
 * [TapID basics](https://github.com/iggyvilla/TapID/wiki/TapID-basics)  
 
 ## Ground Modules
-* [Ground Modules](https://github.com/iggyvilla/TapID/wiki/Ground-Modules) 
+* [Ground Modules](https://github.com/iggyvilla/TapID/wiki/Working-with-Ground-Modules) 
 * [Ground Module logs](https://github.com/iggyvilla/TapID/wiki/Ground-module-logs)
 
 ## Plug-ins
