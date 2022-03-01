@@ -1,6 +1,12 @@
 The Ground Module is based on the Raspberry Pi Pico and MicroPython 3.9. WiFi functionality was added via an ESP-01 and RFID via the MFRC522.
 I bought all of them through [Lazada](https://lazada.com.ph).
 
+
+## Sources
+Big thanks to the following libraries:
+1. `danjperron/micropython-mfrc522`
+2. `dhylands/python_lcd`
+
 ## Setup
 MicroPython works by running the `main.py` present in its root file directory. Transferring the main.py file there is a task you'll have to research yourself because it's different for every workflow. There are some good "quick setup" tutorials on YouTube, which I'm sure you can search for yourself. The setup below is only applicable to PyCharm users.
 
@@ -11,7 +17,8 @@ For workflows like mine using the PyCharm IDE, just install the [PyCharm MicroPy
   <img width="410" src="https://cdn.discordapp.com/attachments/923273861133377556/948141718350462986/unknown.png">
 </p>
 
-
 <p align="center">
   <img width="460" src="https://cdn.discordapp.com/attachments/923273861133377556/948141827897298944/Screen_Shot_2022-03-01_at_4.57.02_PM.png">
 </p>
+
+Now just do `CTRL+R` to run `Flash ground_module_python` and it will flash (transfer) the entire directory instead of a single file.
