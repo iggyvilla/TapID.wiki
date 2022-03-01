@@ -21,7 +21,7 @@ For workflows like mine using the PyCharm IDE, just install the [PyCharm MicroPy
   <img width="460" src="https://cdn.discordapp.com/attachments/923273861133377556/948141827897298944/Screen_Shot_2022-03-01_at_4.57.02_PM.png">
 </p>
 
-Now just do `CTRL+R` to run `Flash ground_module_python` and it will flash (transfer) the entire directory instead of a single file.
+Now just do `CTRL+R` to run `Flash ground_module_python` and it will flash (transfer) the entire directory to the Pi Pico instead of a single file.
 
 ## Types of Ground Modules 
 There are three ground module files, each for different ground module uses and each requires less/more components:
@@ -29,6 +29,6 @@ There are three ground module files, each for different ground module uses and e
 | --- | --- | --- |
 | `canteen_main.py` | Pi Pico, Keypad, ESP-01, MFRC522 | For handling any kind of chit transaction |
 | `attendance_main.py` | Pi Pico, MFRC522, ESP-01 | Handles the attendance logging through RFID cards |
-| `template_main.py` | N/A | An empty template where all the required code is already written |
+| `template_main.py` | N/A | An empty template where all the required code is already written, you can expand on it. |
 
 Just rename the one you want to flash to the main directory to `main.py`.
