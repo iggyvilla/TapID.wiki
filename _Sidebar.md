@@ -9,3 +9,6 @@
 
 ## TapAPI
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
+
+## Extras
+* [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
