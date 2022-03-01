@@ -12,3 +12,4 @@
 
 ## Extras
 * [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
+* [Physical deployment](https://github.com/iggyvilla/TapID/wiki/Physical-deployment)
