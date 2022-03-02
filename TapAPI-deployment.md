@@ -44,3 +44,39 @@ SERVER_PORT = 8000
 ```
 
 Lastly, make sure to set the `TAPID_JWT_PASSWORD` environment variable to the `"pass"` key encoded inside the JWT.
+
+## JWT creation
+
+JWTs are made by using Python [cryptography library](https://pypi.org/project/cryptography/). The code below is code permutated from `utils/authentication.py`. Each card should have a new private_key, so when generating JWTs put it in the `for` loop.
+```py
+import jwt
+from cryptography.hazmat.primitives.asymmetric import rsa
+from cryptography.hazmat.primitives import serialization
+
+# 65537 as a public exponent is standard (e=3 is used sometimes, but a
+#  student can do future research on the security of this RSA implementation)
+private_key = rsa.generate_private_key(
+    public_exponent=65537,
+    key_size=2048
+)
+
+# What's all this PEM, PKCS8, PKCS1 stuff?
+# Read: https://stackoverflow.com/questions/48958304/pkcs1-and-pkcs8-format-for-rsa-private-key
+encrypted_pem_private_key = private_key.private_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PrivateFormat.PKCS8,
+    encryption_algorithm=serialization.NoEncryption()
+)
+
+encrypted_pem_public_key = private_key.public_key().public_bytes(
+    encoding=serialization.Encoding.PEM,
+    format=serialization.PublicFormat.PKCS1
+)
+
+# The private keys come in a byte-encoded format, so we turn it into a string by using .decode('utf-8')
+# Use these encoded keys to make it possible to save it in a database  
+# utf8_pem_private_key = encrypted_pem_private_key.decode('utf-8')
+utf8_pem_public_key = encrypted_pem_public_key.decode('utf-8')
+
+jwt.encode({"hello": "world"}, encrypted_pem_private_key, algorithm="RS256")
+```
