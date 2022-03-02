@@ -30,4 +30,4 @@ Below are some YouTube channels I 100% recommend for learning:
 6. [thenewboston](https://www.youtube.com/user/thenewboston) - C++
 
 ## What if my question is really Tap-centric and Google can't answer it?
-Don't be afraid to open an issue in GitHub and label it as a question! I'll make sure to answer your question.
+Don't be afraid to open an issue in GitHub and label it as a question! I'll make sure to answer your question, little light.
