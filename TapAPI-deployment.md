@@ -33,5 +33,5 @@ To exit a session you can do `Ctrl+B D`
 
 Optionally, you can edit the SSH motd to add the TapAPI logo on connection.
 <p align="center">
-<img width="400" src="https://cdn.discordapp.com/attachments/923273861133377556/948557322823819334/unknown.png">
+<img width="700" src="https://cdn.discordapp.com/attachments/923273861133377556/948557322823819334/unknown.png">
 </p>
