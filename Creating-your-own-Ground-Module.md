@@ -23,6 +23,8 @@ if resp.response_code == 200:
     pass
 ```
 
+I recommend reading through the code, seeing exactly what each statement does, and that will give you a deeper understanding of what is happening.
+
 ## Wiring 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/923273861133377556/948470920807317514/Schematic_TapID_Ground_Module_2022-03-02.png"> 
