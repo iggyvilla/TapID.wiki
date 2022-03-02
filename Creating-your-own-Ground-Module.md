@@ -23,7 +23,7 @@ if resp.response_code == 200:
     pass
 ```
 
-I recommend reading through the code, seeing exactly what each statement does, and that will give you a deeper understanding of what is happening.
+I recommend reading through the code and check exactly what each statement does. That will give you a deeper understanding of what is happening.
 
 ## Wiring 
 <p align="center">
