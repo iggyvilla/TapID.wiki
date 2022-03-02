@@ -30,7 +30,7 @@ I recommend reading through the code, seeing exactly what each statement does, a
 <img src="https://cdn.discordapp.com/attachments/923273861133377556/948470920807317514/Schematic_TapID_Ground_Module_2022-03-02.png"> 
 </p>
 
-Basically, the blue triangle things with the same labels are connected. It's done like that to increase readability. The JST connectors are just connectors to easily disconnect the parts in case of a fault. If it says MFRC522_SCK goes into GP2, then just connect the MFRC522 modules SCK pin to GP2. GND pins always connect to ground, 5V pins always connect to 5V.
+Basically, the blue triangle things with the same labels are connected. It's done like that to increase readability. The JST connectors are just connectors to easily disconnect the parts in case of a fault. If it says MFRC522_SCK goes into GP2, then just connect the MFRC522 modules SCK pin to GP2. GND pins always connect to ground, 5V pins always connect to 5V (called VBUS on the Pi Pico).
 
 But because I love you, person reading this, here is an easier-to-read table of everything:
 | Module | Pin | Pin on Pico |
