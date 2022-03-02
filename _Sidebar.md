@@ -6,6 +6,7 @@
 ## Ground Modules
 * [Working with Ground Modules](https://github.com/iggyvilla/TapID/wiki/Working-with-Ground-Modules) 
 * [Ground Module logs](https://github.com/iggyvilla/TapID/wiki/Ground-module-logs)
+* [Creating your own Ground Modules](https://github.com/iggyvilla/TapID/wiki/Creating-your-own-Ground-Module)
 
 ## TapAPI
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
