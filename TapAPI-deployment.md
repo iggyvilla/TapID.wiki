@@ -35,3 +35,10 @@ Optionally, you can edit the SSH motd to add the TapAPI logo on connection. Just
 <p align="center">
 <img width="700" src="https://cdn.discordapp.com/attachments/923273861133377556/948557322823819334/unknown.png">
 </p>
+
+Next, modify the Ground Module code to point to the server ip and port (port you can specify in the server's main.py file, the IP you'll have to find through other ways ask Google)
+```
+# Find these variables and change them
+SERVER_IP = "127.0.0.1"
+SERVER_PORT = 8000
+```
