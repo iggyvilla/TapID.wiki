@@ -84,3 +84,5 @@ encoded = jwt.encode(
     algorithm="RS256"
 )
 ```
+
+The `encoded` variable can then be put into the card using the Ground Module's WRITE mode.
