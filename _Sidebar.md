@@ -14,3 +14,4 @@
 
 ## Extras
 * [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
+
