@@ -10,7 +10,7 @@
 
 ## TapAPI
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
+* [TapAPI deployment](https://github.com/iggyvilla/TapID/wiki/TapAPI-deployment)
 
 ## Extras
 * [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
-* [Physical deployment](https://github.com/iggyvilla/TapID/wiki/Physical-deployment)
