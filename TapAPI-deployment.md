@@ -29,7 +29,7 @@ tmux new -s tapapi
 # Connect to the session 
 tmux a -t tapapi
 ```
-To exit a session you can do `Ctrl+B D`
+To exit a session you can do `Ctrl+b D`
 
 Optionally, you can edit the SSH motd to add the TapAPI logo on connection (just move the 01-tapapi file to the SSH motd directory and mark it as an executable by doing `chmod +x 01-tapapi`). Just an aesthetic thing.
 <p align="center">
