@@ -20,7 +20,7 @@ pipenv install
 python3.9 main.py
 ```
 
-If you want to use [SSH](https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it), you can install `tmux` so the server can run in the background (`screen` works too, but I'm more familiar with `tmux`).
+If you want to use [SSH](https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it), you can install `tmux` so the server can run in the background and won't close once you exit the SSH session (`screen` works too, but I'm more familiar with `tmux`).
 
 ```sh
 # Make a new tmux session named "tapapi"
