@@ -78,5 +78,9 @@ encrypted_pem_public_key = private_key.public_key().public_bytes(
 # utf8_pem_private_key = encrypted_pem_private_key.decode('utf-8')
 utf8_pem_public_key = encrypted_pem_public_key.decode('utf-8')
 
-jwt.encode({"hello": "world"}, encrypted_pem_private_key, algorithm="RS256")
+encoded = jwt.encode(
+    {"name": "Enrique Miguel Jose E. Villa", "grade": 12, "pass": "Hedcen92"}, 
+    encrypted_pem_private_key, 
+    algorithm="RS256"
+)
 ```
