@@ -85,4 +85,4 @@ encoded = jwt.encode(
 )
 ```
 
-The `encoded` variable can then be put into the card using the Ground Module's WRITE mode.
+The `encoded` variable can then be put into the card using the Ground Module's WRITE mode. You can modify the code to be able to write JWTs one by one to save time. You can do it!
