@@ -19,3 +19,5 @@ Here you can freely edit the `event_name` and `event_data` keys to request the e
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/923273861133377556/948470920807317514/Schematic_TapID_Ground_Module_2022-03-02.png"> 
 </p>
+
+Basically, the blue triangle things with the same labels are connected. It's done like that to increase readability. The JST connectors are just connectors to easily disconnect the parts in case of a fault. If it says MFRC522_SCK goes into GP2, then just connect the MFRC522 modules SCK pin to GP2.
