@@ -29,6 +29,6 @@ There are three ground module files, each for different ground module uses and e
 | --- | --- | --- |
 | `canteen_main.py` | Pi Pico, Keypad, ESP-01, MFRC522 | For handling any kind of chit transaction |
 | `attendance_main.py` | Pi Pico, MFRC522, ESP-01 | Handles the attendance logging through RFID cards |
-| `template_main.py` | N/A | An empty template where all the required code is already written, you can expand on it. |
+| `template_main.py` | Pi Pico, MFRC522, ESP-01 | An empty template where all the required code is already written, you can expand on it. |
 
 Just rename the one you want to flash to the main directory to `main.py`.
