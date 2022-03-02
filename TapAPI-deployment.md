@@ -42,3 +42,5 @@ Next, modify the Ground Module code to point to the server ip and port (port you
 SERVER_IP = "127.0.0.1"
 SERVER_PORT = 8000
 ```
+
+Lastly, make sure to set the `TAPID_JWT_PASSWORD` environment variable to the `"pass"` key encoded inside the JWT.
