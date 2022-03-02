@@ -15,7 +15,7 @@ payload = {
 
 Here you can freely edit the `event_name` and `event_data` keys to request the event_name of your plugin and the data your plugin requires. For context, this is the payload that will be sent in the POST request.
 
-Then in line 245, you can edit the code within the if statement
+Then in line 245, you can edit the code within the if statement to do anything you want. This code gets ran when the user is successfully authenticated.
 ```py
 # If everything went well (200 OK)
 if resp.response_code == 200:
