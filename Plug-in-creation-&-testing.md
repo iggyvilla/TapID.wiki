@@ -10,7 +10,7 @@ event_name = "example_event"
 
 
 def run(jwt_decoded: dict, payload_data: TapAPIRequestPayload, args, conn) -> PluginResponse:
-    return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
+    return PluginResponse(response_code=200, payload={"hello": "world", "echo": payload_data.event_data, "jwt_decoded": jwt_decoded})
 ```
 The plug-in basically echoes back the `event_data` sent to it and the decoded JWT. **ONLY USE THIS FOR TESTING.**
 
@@ -69,7 +69,7 @@ What exactly is being passed in? Below is a table of the different methods per a
 Then anything you want can happen within the function, as long as it returns an instance of the PluginResponse class. This class has to be initialized with an [HTTP response code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) representative of what your plug-in just did and can optionally contain data to return to the Ground Module (which the Ground Module can receive do anything with). In this example plug-in case, we simply "echo" back the data sent to it and the decoded JWT. 
 
 ```py
-    return PluginResponse(response_code=200, payload={"hello": "world", "echo": event_data, "jwt_decoded": jwt_decoded})
+    return PluginResponse(response_code=200, payload={"hello": "world", "echo": payload_data.event_data, "jwt_decoded": jwt_decoded})
 ```
 And that's it! Congratulations on your first plug-in. Just put the plug-in inside the `/plugins` directory of wherever the server is being run on and restart the server (which means you preferably add a plug-in when the system is not being used at all). 
 
