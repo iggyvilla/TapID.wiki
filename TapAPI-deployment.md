@@ -31,7 +31,7 @@ tmux a -t tapapi
 ```
 To exit a session you can do `Ctrl+B D`
 
-Optionally, you can edit the SSH motd to add the TapAPI logo on connection. Just an aesthetic thing.
+Optionally, you can edit the SSH motd to add the TapAPI logo on connection (just move the 01-tapapi file to the SSH motd directory and mark it as an executable by doing `chmod +x 01-tapapi`). Just an aesthetic thing.
 <p align="center">
 <img width="700" src="https://cdn.discordapp.com/attachments/923273861133377556/948557322823819334/unknown.png">
 </p>
