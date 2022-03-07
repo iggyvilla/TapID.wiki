@@ -51,7 +51,7 @@ You can make the Ground Modules connect to the same network as the student Wi-Fi
 It does not need a fast connection (or a connection at all, depending on the usage) to the outside world, it simply needs multiple routers connected to each other. TapAPI only needs a local area connection. **Make sure that the TapAPI IP is assigned a static IP. Check your router settings.**
 
 ### What if I want the websites to have nice URLs, like library.tapid.edu?
-You can go Google on how to make your own local DNS server. The URL will only work if you're connected to the school's Wi-Fi services.
+You can go Google how to make your own local DNS server. The URL will only work if you're connected to the same Wi-Fi as the server. If you want it to work outside school, research port forwarding. If somehow it doesn't work, try and look around port-forwarding services in the Philippines. From experience, most ISPs in the Philippines don't offer port forwarding to non-business Wi-Fis, so if that does happen on your campus' network, you can check out [remote.it](https://remote.it), [ngrok](https://ngrok.com), or [playit.gg](https://playit.gg).
 Here's a cool guide to possibly get you on the right track: https://stevessmarthomeguide.com/home-network-dns-dnsmasq/
 
 ## JWT creation
