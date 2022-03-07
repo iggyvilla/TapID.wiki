@@ -96,7 +96,9 @@ encoded = jwt.encode(
 )
 ```
 
-The `encoded` variable can then be put into the card using the Ground Module's WRITE mode. You can modify the code to be able to write JWTs one by one to save time. You can do it!
+The `encoded` variable can then be put into the card using the Ground Module's WRITE mode. I'll leave it to you to modify the code to be able to write JWTs one by one to save time. You can do it! Here's how I would approach it:
+1) use the `ujson` library to read a JSON file with an array filled with JWTs
+2) put the write code under a for loop and  
 
 ## Troubleshooting
 If you see the following error:
