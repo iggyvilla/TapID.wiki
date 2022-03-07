@@ -20,6 +20,11 @@ pipenv install
 python3.9 main.py
 ```
 
+It's going to ask for you to sign in using your Google account. This is for the google sheet that stores live book borrows. If the library sheet you want to use is private, use an account that has access to the sheets.
+```
+Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth...
+```
+
 If you want to use [SSH](https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it), you can install `tmux` so the server can run in the background and won't close once you exit the SSH session (`screen` works too, but I'm more familiar with `tmux`).
 
 ```sh
