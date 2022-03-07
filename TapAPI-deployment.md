@@ -86,3 +86,13 @@ encoded = jwt.encode(
 ```
 
 The `encoded` variable can then be put into the card using the Ground Module's WRITE mode. You can modify the code to be able to write JWTs one by one to save time. You can do it!
+
+## Troubleshooting
+If you see the following error:
+```
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: Connection refused
+        Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+        Is the server running on that host and accepting TCP/IP connections?
+```
+There is something wrong with your PostgreSQL installation. Is the server on? Can you access it through the command line? Did you run the server using the right `user` and `pass` args?
