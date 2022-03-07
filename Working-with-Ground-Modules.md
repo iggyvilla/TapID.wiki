@@ -27,8 +27,9 @@ Now just do `CTRL+R` to run `Flash ground_module_python` and it will flash (tran
 There are three ground module files, each for different ground module uses and each requires less/more components:
 | Python file | Components needed | Use |
 | --- | --- | --- |
-| `canteen_main.py` | Pi Pico, Keypad, ESP-01, MFRC522 | For handling any kind of chit transaction |
-| `attendance_main.py` | Pi Pico, MFRC522, ESP-01 | Handles the attendance logging through RFID cards |
-| `template_main.py` | Pi Pico, MFRC522, ESP-01 | An empty template where all the required code is already written, you can expand on it. |
+| `canteen_main.py` | Pi Pico, Keypad, ESP-01, MFRC522, LCD | For handling any kind of chit transaction |
+| `library_main.py` | Pi Pico, MFRC522, ESP-01, LCD | For handling the library borrowing |
+| `attendance_main.py` | Pi Pico, MFRC522, ESP-01, LCD | Handles the attendance logging through RFID cards |
+| `template_main.py` | Pi Pico, MFRC522, ESP-01, LCD | An empty template where all the required code is already written, you can expand on it. |
 
 Just rename the one you want to flash to the main directory to `main.py`.
