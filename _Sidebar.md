@@ -12,6 +12,8 @@
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
 * [TapAPI deployment and JWT creation](https://github.com/iggyvilla/TapID/wiki/TapAPI-deployment)
 
+### TapAPI docs
+
 ## Extras
 * [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
 
