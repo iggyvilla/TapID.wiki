@@ -53,7 +53,7 @@ It does not need a fast connection (or a connection at all, depending on the usa
 ### What if I want the websites to have nice URLs, like library.tapid.edu?
 You can go Google how to make your own local DNS server. The URL will only work if you're connected to the same Wi-Fi as the server. Here's a cool guide to possibly get you on the right track: https://stevessmarthomeguide.com/home-network-dns-dnsmasq/
 
-If you want it to work outside school, do some research on port forwarding. If somehow it doesn't work, try and look around port forwarding services in the Philippines. From experience, most ISPs in the Philippines don't offer port forwarding to non-business Wi-Fis, so if that does happen on your campus network, you can check out [remote.it](https://remote.it), [ngrok](https://ngrok.com), or [playit.gg](https://playit.gg).
+If you want the website to work outside school, the local DNS will not work (you will have to buy one from a DNS provider), and for the website to be reachable, do some research on port forwarding. If somehow it doesn't work, try and look around port forwarding services in the Philippines. From experience, most ISPs in the Philippines don't offer port forwarding to non-business Wi-Fis, so if that does happen on your campus network, you can check out [remote.it](https://remote.it), [ngrok](https://ngrok.com), or [playit.gg](https://playit.gg).
 
 
 ## JWT creation
