@@ -45,6 +45,15 @@ SERVER_PORT = 8000
 
 Lastly, make sure to set the `TAPID_JWT_PASSWORD` environment variable to the `"pass"` key encoded inside the JWT.
 
+## Networking
+You can make the Ground Modules connect to the same network as the student Wi-Fi network, but if possible, create a separate network just for TapID requests. When you have to use the same network, make sure to give the server an HTTPS certificate to prevent packet sniffing.
+
+It does not need a fast connection (or a connection at all, depending on the usage) to the outside world, it simply needs multiple routers connected to each other. TapAPI only needs a local area connection. **Make sure that the TapAPI IP is assigned a static IP. Check your router settings.**
+
+### What if I want the websites to have nice URLs, like library.tapid.edu?
+You can go Google on how to make your own local DNS server. The URL will only work if you're connected to the school's Wi-Fi services.
+Here's a cool guide to possibly get you on the right track: https://stevessmarthomeguide.com/home-network-dns-dnsmasq/
+
 ## JWT creation
 
 JWTs are made by using Python [cryptography library](https://pypi.org/project/cryptography/). The code below is code permutated from `utils/authentication.py`. Each card should have a new private_key, so when generating JWTs put it in the `for` loop.
