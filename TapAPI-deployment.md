@@ -24,9 +24,9 @@ It's going to ask for you to sign in using your Google account. This is for the 
 ```
 Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth...
 ```
-<div>
+<p align="center">
 <img src="https://cdn.discordapp.com/attachments/923273861133377556/950357927506628668/unknown.png" width=250px/>
-</div>
+</p>
 
 If you want to use [SSH](https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it), you can install `tmux` so the server can run in the background and won't close once you exit the SSH session (`screen` works too, but I'm more familiar with `tmux`).
 
