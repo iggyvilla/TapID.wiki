@@ -43,7 +43,7 @@ SERVER_IP = "127.0.0.1"
 SERVER_PORT = 8000
 ```
 
-Lastly, make sure to set the `TAPID_JWT_PASSWORD` environment variable to the `"pass"` key encoded inside the JWT.
+Lastly, make sure to set the `TAPID_JWT_PASSWORD` environment variable to the `"pass"` key encoded inside the JWT and set the `GAPIKEY` environment variable to your Google API key (see [this](https://developers.google.com/workspace/guides/create-project), and [this](https://developers.google.com/workspace/guides/enable-apis)).
 
 ## Networking
 You can make the Ground Modules connect to the same network as the student Wi-Fi network, but if possible, create a separate network just for TapID requests. When you have to use the same network, make sure to give the server an HTTPS certificate to prevent packet sniffing.
