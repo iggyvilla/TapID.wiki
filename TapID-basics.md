@@ -1,10 +1,16 @@
 ## What is TapID and its ecosystem?
 I find that the best way to think of TapID is as a way of "virtually signing" things to make sure it's actually you. The way we "sign" things is with public-private key cryptography (A.K.A. [asymmetric cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)). This all came from the idea of paying with RFID cards in the canteen instead of those pesky chits. I first had to address the question: "How do we make sure it's actually the person buying? And how do we keep this information secure and safe?". Once I had that down, the system's potential started to show.
 
-![The very first TapID prototype](https://cdn.discordapp.com/attachments/878539043372171284/940532362666725426/D9D1DFC2-8952-47D0-9F2D-064E63EA92CE.jpg)
-_The very first TapID prototype made by my Grade 10 expo team (Austria, Cabrera, Tolentino, Villa; sorry about the messy lab)_
+<p align="center">
+<img width="720" src="https://cdn.discordapp.com/attachments/878539043372171284/940532362666725426/D9D1DFC2-8952-47D0-9F2D-064E63EA92CE.jpg">
+</p>
 
-![The insides of the very first TapID prototype](https://media.discordapp.net/attachments/878539043372171284/940532437916725318/C5D48764-26E3-4A52-961A-997B7656471A.jpg?width=1280&height=720)
+_The very first TapID prototype_
+
+<p align="center">
+<img width="720" src="https://cdn.discordapp.com/attachments/878539043372171284/940532437916725318/C5D48764-26E3-4A52-961A-997B7656471A.jpg">
+</p>
+
 _Inside the very first TapID prototype. It was powered by the Arduino Mega (I eventually learned that we didn't need this much power OR ports. P.S. learn how to use a protoboard or organize wiring if you use Dupont/jumper wires like this hideous beast)_
 
 If we can verify that it's actually the person putting their card down on a sensor, then we can do a lot with that "verified" status. We can use that to perhaps automate borrowing library books, opening doors, tracking in/out times, etc. There's a lot you can do with it, and I'm sure you can think of something cool and useful to use on.
