@@ -9,10 +9,8 @@
 * [Ground Module logs](https://github.com/iggyvilla/TapID/wiki/Ground-module-logs)
 
 ## TapAPI
-#### General
 * [Plug-in creation and testing](https://github.com/iggyvilla/TapID/wiki/Plug-in-creation-&-testing)
 * [TapAPI deployment and JWT creation](https://github.com/iggyvilla/TapID/wiki/TapAPI-deployment)
-#### TapAPI plug-in docs
 
 ## Extras
 * [Future plans/recommendations](https://github.com/iggyvilla/TapID/wiki/Future-plans)
